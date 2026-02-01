@@ -1,0 +1,11 @@
+Model Information:
+* title:	Sony PS5 DualSense Controller
+* source:	https://sketchfab.com/3d-models/sony-ps5-dualsense-controller-b1d054ee67204ec1984d5fbebd707cde
+* author:	Jayakrishnan Marath (https://sketchfab.com/jayhystic22)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Sony PS5 DualSense Controller" (https://sketchfab.com/3d-models/sony-ps5-dualsense-controller-b1d054ee67204ec1984d5fbebd707cde) by Jayakrishnan Marath (https://sketchfab.com/jayhystic22) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
